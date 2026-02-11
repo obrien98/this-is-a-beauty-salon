@@ -1,0 +1,7 @@
+Business Name: This is a Beauty Salon 
+Address: 516 N State Rd
+City: Briarcliff Manor
+State: NY
+ZIP Code: 10510
+Phone Number: 9149230078
+Email: 
